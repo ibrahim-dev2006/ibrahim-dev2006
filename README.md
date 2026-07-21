@@ -1,4 +1,4 @@
-# 💫 About Me:
+
 👋 Hi, I'm Ibrahim<br><br>🎓 5th Semester Computer Science Student<br>💻 Skilled in C++, Object-Oriented Programming (OOP), and Data Structures & Algorithms (DSA)<br>🧠 Passionate about solving real-world problems through code<br>🗄️ Experienced with SQL and MySQL database design<br>🤖 Currently exploring AI-powered application development<br>📚 Continuously learning and building impactful software projects
 
 
